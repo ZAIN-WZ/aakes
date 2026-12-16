@@ -8,7 +8,7 @@
 
 </div>
 
-![الواجهة الرئيسية](https://github.com/user-attachments/assets/36e41b21-a406-4ba9-a097-c0b9d5440658)
+![الواجهة الرئيسية](https://cdn.jsdelivr.net/gh/ZAIN-WZ/aakes@v1.3.1/screenshots/main.png)
 
 ## لمحة سريعة
 
@@ -66,7 +66,7 @@ aakes
 
 لتغيير أي خيار لاحقاً: أوقف العرض، عدّل الخيار، ثم ابدأ من جديد.
 
-![جلسة نشطة](https://github.com/user-attachments/assets/1f6fad6b-0bfa-4bd6-9ca9-2af01d16ed10)
+![جلسة نشطة](https://cdn.jsdelivr.net/gh/ZAIN-WZ/aakes@v1.3.1/screenshots/session.png)
 
 ## ملاحظات
 
