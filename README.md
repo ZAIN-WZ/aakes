@@ -27,8 +27,10 @@
 | الرابط | ملاحظات |
 |--------|---------|
 | [تحميل من jsDelivr](https://cdn.jsdelivr.net/gh/ZAIN-WZ/aakes@v1.3.1/download/aakes-1.3.1-1.noarch.rpm) | رابط CDN سريع، يُنصح به |
-| [تحميل من GitHub](https://github.com/ZAIN-WZ/aakes/releases/download/v1.3.1/aakes-1.3.1-1.noarch.rpm) | صفحة الإصدار الرسمية |
 | [تحميل من Statically](https://cdn.statically.io/gh/ZAIN-WZ/aakes/v1.3.1/download/aakes-1.3.1-1.noarch.rpm) | مرآة CDN احتياطية |
+| [تحميل من raw.githack](https://raw.githack.com/ZAIN-WZ/aakes/v1.3.1/download/aakes-1.3.1-1.noarch.rpm) | مرآة إضافية |
+
+صفحة الإصدار على GitHub: [v1.3.1](https://github.com/ZAIN-WZ/aakes/releases/tag/v1.3.1)
 
 اسم الملف: **`aakes-1.3.1-1.noarch.rpm`**
 
