@@ -699,6 +699,7 @@ class ControlDeck(QFrame):
     fullscreen_toggled = Signal(bool)
     stretch_toggled = Signal(bool)
     screen_off_toggled = Signal(bool)
+    show_touches_toggled = Signal(bool)
     record_toggled = Signal(bool)
     stay_awake_toggled = Signal(bool)
     screensaver_toggled = Signal(bool)
@@ -784,6 +785,14 @@ class ControlDeck(QFrame):
         )
         self.screen_off_button.toggled.connect(self.screen_off_toggled)
         screen_row.addWidget(self.screen_off_button, 0)
+        self.show_touches_button = self._make_chip("touch", "إظهار اللمس", "StartupChip")
+        self.show_touches_button.setCheckable(True)
+        self.show_touches_button.setToolTip(
+            "يعرض نقاط اللمس الفعلية على شاشة الهاتف أثناء العرض. "
+            "يُطبَّق عند بدء العرض، ولا يعرض نقرات الفأرة من scrcpy."
+        )
+        self.show_touches_button.toggled.connect(self.show_touches_toggled)
+        screen_row.addWidget(self.show_touches_button, 0)
         self.stay_awake_button = self._make_chip("sun", "إبقاء صاحي", "StartupChip")
         self.stay_awake_button.setCheckable(True)
         self.stay_awake_button.setToolTip("يمنع قفل الهاتف طوال العرض. يُطبَّق عند بدء العرض.")
@@ -958,6 +967,7 @@ class ControlDeck(QFrame):
             (self.fullscreen_button, options.fullscreen),
             (self.stretch_button, options.stretch),
             (self.screen_off_button, options.turn_screen_off),
+            (self.show_touches_button, options.show_touches),
             (self.record_button, options.record),
             (self.stay_awake_button, options.stay_awake),
             (self.screensaver_button, options.disable_screensaver),
@@ -1012,6 +1022,7 @@ class ControlDeck(QFrame):
             self.fullscreen_button,
             self.stretch_button,
             self.screen_off_button,
+            self.show_touches_button,
             self.record_button,
             self.stay_awake_button,
             self.screensaver_button,

@@ -17,7 +17,7 @@ from typing import Iterable
 APP_ID = "scrcpy-deck"
 APP_NAME = "عاكس"
 APP_SUBTITLE = "واجهة عربية أنيقة لـ scrcpy"
-APP_VERSION = "1.3.0"
+APP_VERSION = "1.3.1"
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = PROJECT_ROOT / "assets"
@@ -70,6 +70,7 @@ class AdvancedOptions:
     fullscreen: bool = False
     stretch: bool = False
     turn_screen_off: bool = False
+    show_touches: bool = False
     stay_awake: bool = False
     disable_screensaver: bool = False
     no_control: bool = False
@@ -88,6 +89,7 @@ class AdvancedOptions:
             "fullscreen",
             "stretch",
             "turn_screen_off",
+            "show_touches",
             "stay_awake",
             "disable_screensaver",
             "no_control",
@@ -120,6 +122,8 @@ class AdvancedOptions:
         args: list[str] = []
         if self.turn_screen_off:
             args.append("--turn-screen-off")
+        if self.show_touches:
+            args.append("--show-touches")
         if self.stay_awake:
             args.append("--stay-awake")
         if self.disable_screensaver:

@@ -677,6 +677,7 @@ class MainWindow(QWidget):
         self.deck.fullscreen_toggled.connect(self._on_fullscreen_toggled)
         self.deck.stretch_toggled.connect(self._on_stretch_toggled)
         self.deck.screen_off_toggled.connect(self._on_screen_off_toggled)
+        self.deck.show_touches_toggled.connect(self._on_show_touches_toggled)
         self.deck.record_toggled.connect(self._on_record_toggled)
         self.deck.stay_awake_toggled.connect(self._on_stay_awake_toggled)
         self.deck.screensaver_toggled.connect(self._on_screensaver_toggled)
@@ -936,6 +937,7 @@ class MainWindow(QWidget):
         options.fullscreen = self.deck.fullscreen_button.isChecked()
         options.stretch = self.deck.stretch_button.isChecked()
         options.turn_screen_off = self.deck.screen_off_button.isChecked()
+        options.show_touches = self.deck.show_touches_button.isChecked()
         options.record = self.deck.record_button.isChecked()
         options.stay_awake = self.deck.stay_awake_button.isChecked()
         options.disable_screensaver = self.deck.screensaver_button.isChecked()
@@ -1112,6 +1114,12 @@ class MainWindow(QWidget):
                 "warning",
             )
         self._note_next_start("إطفاء الشاشة")
+
+    def _on_show_touches_toggled(self, _enabled: bool) -> None:
+        if self._active_key is not None:
+            return
+        self._sync_options_from_deck()
+        self._note_next_start("إظهار اللمس")
 
     def _on_record_toggled(self, _enabled: bool) -> None:
         if self._active_key is not None:
